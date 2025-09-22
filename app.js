@@ -1,4 +1,5 @@
 let listaDeNomes = [];
+let listaDeNomesSorteados = [];
 
 function validarNome(){
     let campo = document.querySelector('input').value;
@@ -46,7 +47,16 @@ function validarLista(){
 
 function sortearNome(){
     let qntDeNomes = listaDeNomes.length;
-    let indiceNome = parseInt(Math.random()* qntDeNomes + 1);
+    let indiceNome = parseInt(Math.random()* qntDeNomes );
+    if (listaDeNomesSorteados.length === qntDeNomes){
+        listaDeNomesSorteados = [];
+    }
+    if (listaDeNomesSorteados.includes(indiceNome)){
+        return sortearNome();
+    } else{
+        listaDeNomesSorteados.push(indiceNome);
+        console.log(listaDeNomesSorteados);
+    }
     return listaDeNomes[indiceNome];
 };
 
@@ -60,6 +70,7 @@ function exibirNomeSorteado(){
 
 function reiniciarJogo(){
     listaDeNomes = [];
+    listaDeNomesSorteados = [];
     exibirTexto('p', '');
     document.querySelector('p').classList.remove('nome__Selecionado');
     alert('Jogo reiniciado! Não há mais nomes na lista.')

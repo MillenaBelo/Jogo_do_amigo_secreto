@@ -32,7 +32,7 @@ header{
     flex-direction: row;
     align-items: center;
     justify-content: space-evenly;
-    font-size: 35px;
+    font-size: 2.1rem;
     color: var(--cor-tercearia);
     text-shadow: 3px 3px var(--cor-primaria);
 }
@@ -42,7 +42,7 @@ header{
     flex-direction: column;
     align-items: stretch;
     justify-content: space-between;
-    gap: 40px;
+    gap: 2.5rem;
     margin: 2.7% 10%;
 }
 
@@ -56,14 +56,14 @@ header{
     background-color: var(--cor-primaria);
     color: var(--cor-secundaria);
     width: 90%;
-    padding: 4px;
-    font-size: 20px;
+    padding: 0.25rem;
+    font-size: 1.25rem;
     color: var(--cor-defalt);
 }
 
 input::placeholder{
     color: var(--cor-secundaria);
-    font-size: 20px;
+    font-size: 1.25rem;
 }
 
 button:hover{
@@ -73,8 +73,8 @@ button:hover{
 
 button{
     border: var(--borda-padrao);
-    font-size: 30px;
-    padding: 4px 15px;
+    font-size: 1.9rem;
+    padding: 0.25rem 0.9rem;
     background-color: var(--cor-tercearia);
     color: var(--cor-primaria);
 }
@@ -83,10 +83,10 @@ button{
     display: flex;
     justify-content: space-between;
     border: var(--borda-padrao);
-    padding: 4px 4px 4px 4px;
-    min-height: 100px;
+    padding: 0.25rem 0.25rem 0.25rem 0.25rem;
+    min-height: 6.25rem;
     color: var(--cor-defalt);
-    font-size: 20px;
+    font-size: 1.25rem;
 }
 
 .area__botao{
@@ -98,8 +98,8 @@ footer{
     background-color: var(--cor-secundaria);
     color: var(--cor-primaria);
     text-align: left;
-    padding: 10px;
-    font-size: 14px;
+    padding: 0.6rem;
+    font-size: 0.9rem;
 }
 
 h2{
@@ -107,7 +107,7 @@ h2{
 }
 
 .nome__Selecionado{
-    font-size: 50px;
+    font-size: 3.1rem;
     text-align: center;
     width: 100%;
     vertical-align: baseline;
